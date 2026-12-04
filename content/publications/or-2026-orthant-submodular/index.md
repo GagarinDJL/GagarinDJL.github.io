@@ -13,7 +13,8 @@ publication_types: ["article-journal"]
 publication: "SIAM Journal on Computing"
 publication_short: "SICOMP"
 venue_metrics:
-  - label: "CCF A (2026)"
+  - label: "CCF A"
+    year: "2026"
     url: "https://kyc.lsu.edu.cn/_upload/article/files/20/77/2cbaa3754eb9aff9ed74cafed8ff/23a8de02-594c-445f-b084-69b0193c05b3.pdf#page=38"
 status: under review
 featured: true

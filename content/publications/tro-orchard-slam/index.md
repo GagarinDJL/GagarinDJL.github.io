@@ -23,7 +23,8 @@ publication: "Journal of Field Robotics"
 publication_short: "JFR"
 citation_details: "43(7), 4880–4903"
 venue_metrics:
-  - label: "CAA A (2024)"
+  - label: "CAA A"
+    year: "2024"
     url: "https://www.caa.org.cn/Uploads/image/file/20250409/20250409163352_52457.pdf#page=6"
 hugoblox:
   ids:

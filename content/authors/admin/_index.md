@@ -90,10 +90,12 @@ education:
         url: https://people.ucas.ac.cn/~jianming?language=en
     summary_home: |
       Dai began a combined master’s and doctoral program in September 2020 and entered the doctoral phase in March 2023. She graduated with her Ph.D. in October 2026.
-      Her dissertation examined how group interactions shape the spread of opinions and how to choose seed nodes in a network.
+
+      Doctoral dissertation — *Research on Opinion Propagation Models and Group-aware Influence Optimization Algorithms in Social Networks*
     summary: |
       Dai began a combined master’s and doctoral program in September 2020 and entered the doctoral phase in March 2023. She graduated with her Ph.D. in October 2026.
-      Her dissertation modeled how opinions spread when people interact in groups. She studied the computational complexity of choosing seed nodes and evaluated approximation algorithms both theoretically and experimentally.
+
+      Doctoral dissertation — *Research on Opinion Propagation Models and Group-aware Influence Optimization Algorithms in Social Networks*
     # button:
     #   text: 'Read Thesis'
     #   url: 'https://example.com/thesis.pdf'
@@ -114,7 +116,7 @@ education:
     summary: |
       During her visit to the Department of Computer Science, she and her collaborators developed mathematical models for decision problems. They used optimization algorithms and machine learning to solve them and tested the methods on data.
 
-  - area: Bachelor of Management in Information Systems
+  - area: Bachelor of Management in Information Management and Information Systems
     institution: Beijing University of Chemical Technology (BUCT)
     institution_url: https://english.buct.edu.cn/main.htm
     date_start: 2016-09-01
@@ -216,23 +218,22 @@ service:
 
   - category: Research Projects
     items:
-      - position: "Risk and Safety Analytics for Power-Grid Construction"
+      - position: Risk and Safety Analytics for Power-Grid Construction
         role: Student Team Lead
-        institution: UCAS × State Grid Henan EPRI
+        institution: State Grid Henan Electric Power Research Institute
         period: 2022.10–2022.12
         show_on_site: false
         show_on_homepage: false
         summary: |
-          Led a 6-member student team, under faculty supervision, to build a safety-violation taxonomy and 1,498-case labeled dataset, conduct association and clustering analyses, and translate data patterns into targeted management recommendations.
+          Under faculty supervision, led a six-member student team to build a 1,498-case dataset and a hierarchical safety taxonomy. Conducted association-rule and clustering analyses and developed construction-safety management recommendations.
 
-      - position: "Hazard-Source Tracing with Fault-Tree Modeling"
-        role: Student Research Team Co-Lead
-        institution: Department of Emergency Management
+      - position: Hazard-Source Tracing with Fault-Tree Modeling
+        role: Research Contributor
         period: 2022.05–2023.04
         show_on_site: false
         show_on_homepage: false
         summary: |
-          Co-led the student research team under faculty supervision, developed a hazard-source tracing method based on fault-tree analysis, completed multi-case studies, and contributed major sections to the final report.
+          Under faculty supervision, contributed to fault-tree analysis, hazard-source tracing, and case studies. Wrote major sections of the report.
 
 # Skills
 # Add your own SVG icons to `assets/media/icons/`

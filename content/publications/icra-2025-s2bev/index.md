@@ -36,7 +36,11 @@ publication: "IEEE International Conference on Robotics and Automation"
 publication_short: "ICRA"
 citation_details: "13160–13165"
 venue_metrics:
-  - label: "ICORE A* (2026)"
+  - label: "CCF B"
+    year: "2026"
+    url: "https://kyc.lsu.edu.cn/_upload/article/files/20/77/2cbaa3754eb9aff9ed74cafed8ff/23a8de02-594c-445f-b084-69b0193c05b3.pdf#page=58"
+  - label: "ICORE A*"
+    year: "2026"
     url: "https://portal.core.edu.au/conf-ranks/2051/"
 
 abstract: >-

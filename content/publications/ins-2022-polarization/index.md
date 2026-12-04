@@ -25,9 +25,14 @@ publication: "Information Sciences"
 publication_short: ""
 citation_details: "609 (2022), 195–214"
 venue_metrics:
-  - label: "JCR Q1 in Computer Science, Information Systems (2022)"
+  - label: "CAS Zone 1 (Top)"
+    # Source: homepage CV. Edition unspecified. Link opens the CAS lookup portal.
+    url: "https://www.fenqubiao.com/"
+  - label: "JCR Q1 (Computer Science, Information Systems)"
+    year: "2022"
     url: "https://www.chospab.es/biblioteca/DOCUMENTOS/factor_impacto/2022.pdf"
-  - label: "CAA A (2024)"
+  - label: "CAA A"
+    year: "2024"
     url: "https://www.caa.org.cn/Uploads/image/file/20250409/20250409163352_52457.pdf#page=15"
 
 # Abstract/Summary (optional)

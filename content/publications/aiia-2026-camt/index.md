@@ -24,7 +24,17 @@ publication: "Artificial Intelligence in Agriculture"
 publication_short: "AIIA"
 citation_details: "16(3), 2058–2075"
 venue_metrics:
-  - label: "2025 Journal Impact Factor 16.1, ranked 1/95 in Agriculture, Multidisciplinary (JCR Q1)"
+  - label: "CAS Zone 1 (Top)"
+    # Source: homepage CV. Edition unspecified. Link opens the CAS lookup portal.
+    url: "https://www.fenqubiao.com/"
+  - label: "JCR Q1"
+    year: "2025"
+    url: "https://www.keaipublishing.com/en/news/journals-indexed-by-wos-core-collection/"
+  - label: "IF 16.1"
+    year: "2025"
+    url: "https://www.keaipublishing.com/en/news/journals-indexed-by-wos-core-collection/"
+  - label: "1/95 in Agriculture, Multidisciplinary"
+    year: "2025"
     url: "https://www.keaipublishing.com/en/news/journals-indexed-by-wos-core-collection/"
 date: "2026-08-20T00:00:00Z"
 hugoblox:

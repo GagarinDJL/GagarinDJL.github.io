@@ -24,12 +24,18 @@ publication: "Chinese Journal of Management Science"
 publication_short: ""
 citation_details: "33(3), 139–150"
 venue_metrics:
-  - label: "FMS T1 (2025)"
-    url: "https://www.fms-journal.net/journals_cn?num=20&page=1"
-  - label: "CSSCI source journal (2025–2026)"
+  - label: "CSSCI source journal"
+    year: "2025–2026"
     url: "https://rwskc.zust.edu.cn/__local/3/CB/3F/ADA3D8675FEDE867F8F7B11E39E_8198B043_2A396.pdf?e=.pdf"
-  - label: "CSCD Core (2025–2026)"
+  - label: "CSCD Core"
+    year: "2025–2026"
     url: "https://sciencechina.cn/scichina2/style/sourcelist25_26.pdf"
+  - label: "PKU Core Journals"
+    year: "2023"
+    url: "https://kyc.szcu.edu.cn/_upload/article/files/8d/60/7e1d48a545918a57ce03453e2188/8217b210-b08a-49c3-b75a-b70fdfd0bec8.pdf#page=3"
+  - label: "FMS T1"
+    year: "2025"
+    url: "https://www.fms-journal.net/journals_cn?num=20&page=1"
 
 # Abstract/Summary (optional) — keep placeholders as comments if unavailable
 abstract: >-
