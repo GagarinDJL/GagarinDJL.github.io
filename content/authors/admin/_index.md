@@ -89,10 +89,10 @@ education:
       - name: Prof. Jianming Zhu
         url: https://people.ucas.ac.cn/~jianming?language=en
     summary_home: |
-      Dai began a combined master’s and doctoral program in September 2020 and entered the doctoral phase in March 2023. She graduated with her Ph.D. on October 16, 2026.
+      Dai began a combined master’s and doctoral program in September 2020 and entered the doctoral phase in March 2023. She graduated with her Ph.D. in October 2026.
       Her dissertation examined how group interactions shape the spread of opinions and how to choose seed nodes in a network.
     summary: |
-      Dai began a combined master’s and doctoral program in September 2020 and entered the doctoral phase in March 2023. She graduated with her Ph.D. on October 16, 2026.
+      Dai began a combined master’s and doctoral program in September 2020 and entered the doctoral phase in March 2023. She graduated with her Ph.D. in October 2026.
       Her dissertation modeled how opinions spread when people interact in groups. She studied the computational complexity of choosing seed nodes and evaluated approximation algorithms both theoretically and experimentally.
     # button:
     #   text: 'Read Thesis'
@@ -118,7 +118,7 @@ education:
     institution: Beijing University of Chemical Technology (BUCT)
     institution_url: https://english.buct.edu.cn/main.htm
     date_start: 2016-09-01
-    date_end: 2020-06-30
+    date_end: 2020-06-15
     summary: ''
 
 # work:
