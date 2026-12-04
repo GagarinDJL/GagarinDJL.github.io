@@ -17,8 +17,7 @@
   {{- else with $short }}, <em>{{ . | markdownify }}</em>{{ end }}
   {{- with $item.Params.citation_details }}, {{ . }}{{ end }}
   {{- if and (not $item.Params.hide_date) (not $item.Date.IsZero) }}, {{ $item.Date.Format "2006" }}{{ end }}
-
-  · {{ partial "publication-details.html" $item }}
+  {{- partial "publication-details.html" (dict "page" $item "hasPrefix" true) }}
 
   {{/* Cite/DOI 链接 */}}
   {{ if $has_attachments }}

@@ -36,6 +36,11 @@
    【层级1】全站通用样式
    ======================================== */
 
+/* 首页、论文列表和详情页共用的评价链接 */
+.publication-details a {
+	text-decoration: none !important;
+}
+
 /* 首页各区块统一的标题样式（被多个block共享） */
 .home-section-heading {
 	font-size: 1.75rem !important;
